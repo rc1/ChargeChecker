@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV Charging Tracker - Fife, Scotland</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>EV Charging Tracker</h1>
+            <p class="subtitle">Monitoring charging points in Anstruther, St Andrews & Fairmont</p>
+        </div>
+        <div class="header-status">
+            <span id="last-update">Loading...</span>
+            <button id="refresh-btn" onclick="refreshData()">Refresh</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Summary Cards -->
+        <section class="summary-section">
+            <div class="summary-cards">
+                <div class="card summary-card">
+                    <div class="card-icon total">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 6h-2V4h-2v2h-2V4H9v2H7V4H5v2H3v12h18V6h-2zm-2 4h-3v3h3v-3z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-value" id="total-chargers">--</span>
+                        <span class="card-label">Total Chargers</span>
+                    </div>
+                </div>
+                <div class="card summary-card available">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-value" id="available-chargers">--</span>
+                        <span class="card-label">Available</span>
+                    </div>
+                </div>
+                <div class="card summary-card in-use">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 9h-2v6h2v-6zm0-4h-2v2h2V7z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-value" id="in-use-chargers">--</span>
+                        <span class="card-label">In Use</span>
+                    </div>
+                </div>
+                <div class="card summary-card offline">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                        </svg>
+                    </div>
+                    <div class="card-content">
+                        <span class="card-value" id="offline-chargers">--</span>
+                        <span class="card-label">Offline/Unknown</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Tabs -->
+        <section class="locations-section">
+            <div class="tabs">
+                <button class="tab active" data-location="all">All Locations</button>
+                {% for key, loc in locations.items() %}
+                <button class="tab" data-location="{{ key }}">{{ loc.name }}</button>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- Chargers List -->
+        <section class="chargers-section">
+            <h2>Charging Points</h2>
+            <div id="chargers-list" class="chargers-grid">
+                <div class="loading">Loading chargers...</div>
+            </div>
+        </section>
+
+        <!-- Historical Data -->
+        <section class="history-section">
+            <h2>Availability Over Time</h2>
+            <div class="chart-controls">
+                <select id="time-range">
+                    <option value="1">Last 24 Hours</option>
+                    <option value="7" selected>Last 7 Days</option>
+                    <option value="30">Last 30 Days</option>
+                </select>
+            </div>
+            <div class="chart-container">
+                <canvas id="availability-chart"></canvas>
+            </div>
+        </section>
+
+        <!-- Hourly Pattern -->
+        <section class="pattern-section">
+            <h2>Hourly Availability Pattern</h2>
+            <p class="section-description">Average availability by hour of day</p>
+            <div class="chart-container">
+                <canvas id="hourly-chart"></canvas>
+            </div>
+        </section>
+
+        <!-- Scheduler Status -->
+        <section class="status-section">
+            <h2>System Status</h2>
+            <div class="status-info">
+                <div class="status-item">
+                    <span class="status-label">Scheduler:</span>
+                    <span id="scheduler-status" class="status-value">--</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Check Interval:</span>
+                    <span class="status-value">{{ check_interval }} minutes</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Last Check:</span>
+                    <span id="last-check" class="status-value">--</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">Next Check:</span>
+                    <span id="next-check" class="status-value">--</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data source: ChargePlace Scotland | Updated every {{ check_interval }} minutes</p>
+    </footer>
+
+    <!-- Charger Detail Modal -->
+    <div id="charger-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="charger-detail">
+                <div class="loading">Loading...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
