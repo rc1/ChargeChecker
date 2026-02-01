@@ -1,0 +1,56 @@
+{
+  "main_website": {
+    "success": true,
+    "status_code": 200
+  },
+  "map_page": {
+    "success": true,
+    "status_code": 200,
+    "content_length": 112783
+  },
+  "api_endpoints": [
+    {
+      "url": "https://chargeplacescotland.org/api/v1/chargepoints",
+      "success": false,
+      "status_code": 404
+    },
+    {
+      "url": "https://chargeplacescotland.org/api/chargepoints",
+      "success": false,
+      "status_code": 404
+    },
+    {
+      "url": "https://chargeplacescotland.org/wp-json/cps/v1/chargepoints",
+      "success": false,
+      "status_code": 404
+    }
+  ],
+  "discovered_endpoints": [
+    "https://khms0.googleapis.com/kh?v=1007\\u0026hl=en-GB\\u0026gl=US\\u0026",
+    "https://khms1.googleapis.com/kh?v=1007\\u0026hl=en-GB\\u0026gl=US\\u0026",
+    "https://cbks0.googleapis.com/cbk?",
+    "https://cbks1.googleapis.com/cbk?",
+    "https://khms0.googleapis.com/kh?v=169\\u0026hl=en-GB\\u0026gl=US\\u0026",
+    "https://khms1.googleapis.com/kh?v=169\\u0026hl=en-GB\\u0026gl=US\\u0026",
+    "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?hl=en-GB\\u0026gl=US\\u0026",
+    "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?hl=en-GB\\u0026gl=US\\u0026",
+    "https://maps.googleapis.com",
+    "https://maps.googleapis.com",
+    "https://www.youtube.com/player_api",
+    "https://player.vimeo.com/api/player.js",
+    "https://player.vimeo.com/api/player.js",
+    "https://www.youtube.com/iframe_api"
+  ],
+  "gov_endpoints": [
+    {
+      "url": "https://www.transport.gov.scot/media/chargepoints.json",
+      "success": false,
+      "status_code": 404
+    },
+    {
+      "url": "https://statistics.gov.scot/resource?uri=http://statistics.gov.scot/data/ev-chargepoints",
+      "success": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+  ]
+}

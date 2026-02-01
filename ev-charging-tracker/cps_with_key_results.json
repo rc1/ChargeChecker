@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-02-01T11:20:16.888953",
+  "static_count": 2379,
+  "dynamic_count": 2379,
+  "location_results": {
+    "anstruther": 0,
+    "st_andrews": 0,
+    "fairmont": 0
+  },
+  "chargers": {
+    "anstruther": [],
+    "st_andrews": [],
+    "fairmont": []
+  }
+}
