@@ -1,0 +1,18 @@
+# Render Blueprint for EV Charging Tracker
+# Deploy to Render: https://render.com
+
+services:
+  - type: web
+    name: ev-charging-tracker
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir src app:app --bind 0.0.0.0:$PORT --workers 1 --threads 2
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.7
+      - key: EV_TRACKER_DB
+        value: /opt/render/project/data/ev_charging.db
+    disk:
+      name: ev-data
+      mountPath: /opt/render/project/data
+      sizeGB: 1

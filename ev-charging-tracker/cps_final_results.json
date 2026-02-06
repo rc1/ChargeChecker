@@ -1,0 +1,2947 @@
+{
+  "timestamp": "2026-02-01T11:21:49.499832",
+  "data_source": "ChargePlace Scotland",
+  "api_endpoints": {
+    "static": "https://account.chargeplacescotland.org/api/v3/poi/chargepoint/static",
+    "dynamic": "https://account.chargeplacescotland.org/api/v2/poi/chargepoint/dynamic"
+  },
+  "total_chargers_in_scotland": 28,
+  "location_results": {
+    "anstruther": 20,
+    "st_andrews": 33,
+    "fairmont": 28
+  },
+  "chargers": {
+    "anstruther": [
+      {
+        "id": "10883619",
+        "site_name": "East Basin Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "East Basin Car Park, Anstruther",
+        "postcode": "KY10 3AB",
+        "lat": 56.221611,
+        "lon": -2.697097,
+        "distance_km": 0.27,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621667",
+        "site_name": "St Andrews Road Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "St Andrews Road Car Park",
+        "postcode": "KY10 3JA",
+        "lat": 56.22412,
+        "lon": -2.70551,
+        "distance_km": 0.36,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621672",
+        "site_name": "The Common Car Park, St Monans",
+        "street": "St Monans",
+        "city": "The Common Car Park",
+        "postcode": "KY10 2DH",
+        "lat": 56.20631,
+        "lon": -2.76186,
+        "distance_km": 4.3,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "6551099",
+        "site_name": "Lochay Homes St Monans",
+        "street": "St Monans",
+        "city": "Anstruther",
+        "postcode": "KY11 2DD",
+        "lat": 56.20581,
+        "lon": -2.773282,
+        "distance_km": 4.96,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621650",
+        "site_name": "Marketgate Car Park, Crail",
+        "street": "Crail",
+        "city": "Marketgate South",
+        "postcode": "KY10 3TL",
+        "lat": 56.26103,
+        "lon": -2.62591,
+        "distance_km": 6.17,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "904961",
+        "site_name": "University St Andrews Laidlaw Music Centre",
+        "street": "Laidlaw Music Centre, Queens terrace",
+        "city": "St Andrews",
+        "postcode": "KY16 9QF",
+        "lat": 56.337305,
+        "lon": -2.793743,
+        "distance_km": 13.91,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621641",
+        "site_name": "Argyle Street Car Park, St Andrews",
+        "street": "St Andrews",
+        "city": "Argyle Street Car Park, St Andrews",
+        "postcode": "KY16 9BX",
+        "lat": 56.33882,
+        "lon": -2.80213,
+        "distance_km": 14.29,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622994",
+        "site_name": "University of St Andrews School of Economics,  St Andrews",
+        "street": "St Andrews",
+        "city": "School of Economics and Finance",
+        "postcode": "KY16 9AR",
+        "lat": 56.34232,
+        "lon": -2.79182,
+        "distance_km": 14.37,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "2381939",
+        "site_name": "The Temple Car Park, Lower Largo",
+        "street": "Main Street",
+        "city": "Lower Largo",
+        "postcode": "KY8 6JH",
+        "lat": 56.212965,
+        "lon": -2.932482,
+        "distance_km": 14.44,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "652517",
+        "site_name": "University of St Andrews, Observatory Building, St Andrews",
+        "street": "St Andrews",
+        "city": "Buchanan Gardens",
+        "postcode": "KY16 9LZ",
+        "lat": 56.33663,
+        "lon": -2.81645,
+        "distance_km": 14.49,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622990",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 14.51,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622991",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 14.51,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622993",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 14.51,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622984",
+        "site_name": "University of St Andrews, Gateway Building, St Andrews",
+        "street": "St. Andrews",
+        "city": "University of St Andrews",
+        "postcode": "KY16 9TF",
+        "lat": 56.34088,
+        "lon": -2.80875,
+        "distance_km": 14.68,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "623246",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 14.76,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "621677",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 14.76,
+        "overall_status": "MIXED",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "622985",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 14.82,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622986",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 14.82,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621659",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 14.9,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621673",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 14.9,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      }
+    ],
+    "st_andrews": [
+      {
+        "id": "904961",
+        "site_name": "University St Andrews Laidlaw Music Centre",
+        "street": "Laidlaw Music Centre, Queens terrace",
+        "city": "St Andrews",
+        "postcode": "KY16 9QF",
+        "lat": 56.337305,
+        "lon": -2.793743,
+        "distance_km": 0.33,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621641",
+        "site_name": "Argyle Street Car Park, St Andrews",
+        "street": "St Andrews",
+        "city": "Argyle Street Car Park, St Andrews",
+        "postcode": "KY16 9BX",
+        "lat": 56.33882,
+        "lon": -2.80213,
+        "distance_km": 0.35,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622994",
+        "site_name": "University of St Andrews School of Economics,  St Andrews",
+        "street": "St Andrews",
+        "city": "School of Economics and Finance",
+        "postcode": "KY16 9AR",
+        "lat": 56.34232,
+        "lon": -2.79182,
+        "distance_km": 0.41,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "623246",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 0.74,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "621677",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 0.74,
+        "overall_status": "MIXED",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "622984",
+        "site_name": "University of St Andrews, Gateway Building, St Andrews",
+        "street": "St. Andrews",
+        "city": "University of St Andrews",
+        "postcode": "KY16 9TF",
+        "lat": 56.34088,
+        "lon": -2.80875,
+        "distance_km": 0.75,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622985",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 1.05,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622986",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 1.05,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "652517",
+        "site_name": "University of St Andrews, Observatory Building, St Andrews",
+        "street": "St Andrews",
+        "city": "Buchanan Gardens",
+        "postcode": "KY16 9LZ",
+        "lat": 56.33663,
+        "lon": -2.81645,
+        "distance_km": 1.27,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622990",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 1.57,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622991",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 1.57,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622993",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 1.57,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621659",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 1.63,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621673",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 1.63,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622989",
+        "site_name": "Eden Campus 3",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36287,
+        "lon": -2.89175,
+        "distance_km": 6.39,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622987",
+        "site_name": "Eden Campus 5",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36294,
+        "lon": -2.89177,
+        "distance_km": 6.4,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622988",
+        "site_name": "Eden Campus 4",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36293,
+        "lon": -2.89179,
+        "distance_km": 6.4,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621660",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 7.14,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621653",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 7.14,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621658",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 7.14,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "2381936",
+        "site_name": "Bogwell Car Park, Ceres",
+        "street": "Bogwell Car Park",
+        "city": "Ceres",
+        "postcode": "KY15 5QN",
+        "lat": 56.291415,
+        "lon": -2.971309,
+        "distance_km": 12.04,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621652",
+        "site_name": "Fluthers Car Park, Cupar",
+        "street": "Fluthers Car Park",
+        "city": "Cupar",
+        "postcode": "KY15 4HJ",
+        "lat": 56.320486,
+        "lon": -3.009698,
+        "distance_km": 13.31,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "10987040",
+        "site_name": "Fluthers Car Park, Cupar",
+        "street": "Fluthers Car Park",
+        "city": "Cupar",
+        "postcode": "KY15 4HJ",
+        "lat": 56.320486,
+        "lon": -3.009698,
+        "distance_km": 13.31,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622445",
+        "site_name": "Cupar Railway Station, Cupar",
+        "street": "Cupar",
+        "city": "Station Road",
+        "postcode": "KY15 5HX",
+        "lat": 56.31727,
+        "lon": -3.00951,
+        "distance_km": 13.36,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "621670",
+        "site_name": "Tayport Harbour",
+        "street": "Tayport Harbour",
+        "city": "Tayport",
+        "postcode": "DD6 9BG",
+        "lat": 56.45086,
+        "lon": -2.88103,
+        "distance_km": 13.4,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "621651",
+        "site_name": "Bonnygate Car Park, Cupar",
+        "street": "Cupar",
+        "city": "Bonnygate Car Park, Cupar",
+        "postcode": "KY15 4LB",
+        "lat": 56.31897,
+        "lon": -3.01468,
+        "distance_km": 13.64,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621650",
+        "site_name": "Marketgate Car Park, Crail",
+        "street": "Crail",
+        "city": "Marketgate South",
+        "postcode": "KY10 3TL",
+        "lat": 56.26103,
+        "lon": -2.62591,
+        "distance_km": 13.7,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621667",
+        "site_name": "St Andrews Road Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "St Andrews Road Car Park",
+        "postcode": "KY10 3JA",
+        "lat": 56.22412,
+        "lon": -2.70551,
+        "distance_km": 14.04,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "909330",
+        "site_name": "Waterstone Crook Sports Centre, Newport on Tay",
+        "street": "Waterstone Crook Sports Centre, Newport on Tay",
+        "city": "Newport-on-Tay",
+        "postcode": "DD6 8HY",
+        "lat": 56.4320663,
+        "lon": -2.9539311,
+        "distance_km": 14.1,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "10883619",
+        "site_name": "East Basin Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "East Basin Car Park, Anstruther",
+        "postcode": "KY10 3AB",
+        "lat": 56.221611,
+        "lon": -2.697097,
+        "distance_km": 14.51,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "2499160",
+        "site_name": "Tay Bridge Car Park",
+        "street": "Tay Road Bridge Car Park",
+        "city": "Newport-on-Tay",
+        "postcode": "DD1 3JB",
+        "lat": 56.447139,
+        "lon": -2.93188,
+        "distance_km": 14.55,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "6551099",
+        "site_name": "Lochay Homes St Monans",
+        "street": "St Monans",
+        "city": "Anstruther",
+        "postcode": "KY11 2DD",
+        "lat": 56.20581,
+        "lon": -2.773282,
+        "distance_km": 14.97,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621672",
+        "site_name": "The Common Car Park, St Monans",
+        "street": "St Monans",
+        "city": "The Common Car Park",
+        "postcode": "KY10 2DH",
+        "lat": 56.20631,
+        "lon": -2.76186,
+        "distance_km": 15.0,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "OCCUPIED"
+          }
+        ]
+      }
+    ],
+    "fairmont": [
+      {
+        "id": "622994",
+        "site_name": "University of St Andrews School of Economics,  St Andrews",
+        "street": "St Andrews",
+        "city": "School of Economics and Finance",
+        "postcode": "KY16 9AR",
+        "lat": 56.34232,
+        "lon": -2.79182,
+        "distance_km": 3.52,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "904961",
+        "site_name": "University St Andrews Laidlaw Music Centre",
+        "street": "Laidlaw Music Centre, Queens terrace",
+        "city": "St Andrews",
+        "postcode": "KY16 9QF",
+        "lat": 56.337305,
+        "lon": -2.793743,
+        "distance_km": 3.86,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621641",
+        "site_name": "Argyle Street Car Park, St Andrews",
+        "street": "St Andrews",
+        "city": "Argyle Street Car Park, St Andrews",
+        "postcode": "KY16 9BX",
+        "lat": 56.33882,
+        "lon": -2.80213,
+        "distance_km": 4.25,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "623246",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 4.48,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "621677",
+        "site_name": "Petheram Bridge Car Park, St Andrews",
+        "street": "Petheram Bridge Car Park",
+        "city": "St Andrews",
+        "postcode": "KY16 9SG",
+        "lat": 56.34191,
+        "lon": -2.80813,
+        "distance_km": 4.48,
+        "overall_status": "MIXED",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "50"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "622984",
+        "site_name": "University of St Andrews, Gateway Building, St Andrews",
+        "street": "St. Andrews",
+        "city": "University of St Andrews",
+        "postcode": "KY16 9TF",
+        "lat": 56.34088,
+        "lon": -2.80875,
+        "distance_km": 4.55,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622985",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 4.83,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622986",
+        "site_name": "University of St Andrews Agnes Blackadder Hall Car Park",
+        "street": "Fife",
+        "city": "Agnes Blackadder Hall Car Park",
+        "postcode": "KY16 9XW",
+        "lat": 56.34092,
+        "lon": -2.81356,
+        "distance_km": 4.83,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "652517",
+        "site_name": "University of St Andrews, Observatory Building, St Andrews",
+        "street": "St Andrews",
+        "city": "Buchanan Gardens",
+        "postcode": "KY16 9LZ",
+        "lat": 56.33663,
+        "lon": -2.81645,
+        "distance_km": 5.16,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621659",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 5.46,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621673",
+        "site_name": "New Madras College, St Andrews",
+        "street": "St Andrews",
+        "city": "Bell Brae",
+        "postcode": "KY16 9BY",
+        "lat": 56.33881,
+        "lon": -2.82308,
+        "distance_km": 5.46,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622990",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 5.47,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622991",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 5.47,
+        "overall_status": "IN_USE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "UNKNOWN"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNKNOWN"
+          }
+        ]
+      },
+      {
+        "id": "622993",
+        "site_name": "University of St Andrews, David Russell Building",
+        "street": "St Andrews",
+        "city": "University of St Andrews ",
+        "postcode": "KY16 9LY",
+        "lat": 56.33543,
+        "lon": -2.82098,
+        "distance_km": 5.47,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622987",
+        "site_name": "Eden Campus 5",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36294,
+        "lon": -2.89177,
+        "distance_km": 9.48,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622988",
+        "site_name": "Eden Campus 4",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36293,
+        "lon": -2.89179,
+        "distance_km": 9.48,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "622989",
+        "site_name": "Eden Campus 3",
+        "street": "St Andrews",
+        "city": "Walter Bower House, Main Street",
+        "postcode": "KY16 0US",
+        "lat": 56.36287,
+        "lon": -2.89175,
+        "distance_km": 9.48,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621660",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 9.78,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621653",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 9.78,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621658",
+        "site_name": "Leuchars Rail Station Car Park",
+        "street": "Junction Road",
+        "city": "Leuchars",
+        "postcode": "KY16 0HN",
+        "lat": 56.37621,
+        "lon": -2.89224,
+        "distance_km": 9.78,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621650",
+        "site_name": "Marketgate Car Park, Crail",
+        "street": "Crail",
+        "city": "Marketgate South",
+        "postcode": "KY10 3TL",
+        "lat": 56.26103,
+        "lon": -2.62591,
+        "distance_km": 12.45,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "621670",
+        "site_name": "Tayport Harbour",
+        "street": "Tayport Harbour",
+        "city": "Tayport",
+        "postcode": "DD6 9BG",
+        "lat": 56.45086,
+        "lon": -2.88103,
+        "distance_km": 13.89,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "OCCUPIED"
+          }
+        ]
+      },
+      {
+        "id": "621667",
+        "site_name": "St Andrews Road Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "St Andrews Road Car Park",
+        "postcode": "KY10 3JA",
+        "lat": 56.22412,
+        "lon": -2.70551,
+        "distance_km": 14.58,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "620936",
+        "site_name": "Marine Drive",
+        "street": "Marine Drive",
+        "city": "Monifieth",
+        "postcode": "DD5 4NN",
+        "lat": 56.4799,
+        "lon": -2.81294,
+        "distance_km": 14.74,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "51"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "51"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "620943",
+        "site_name": "Marine Drive",
+        "street": "Marine Drive",
+        "city": "Monifieth",
+        "postcode": "DD5 4NN",
+        "lat": 56.4799,
+        "lon": -2.81294,
+        "distance_km": 14.74,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "Rapid",
+            "plug_type": "CCS",
+            "max_rate_kw": "51"
+          },
+          {
+            "id": "2",
+            "type": "Rapid",
+            "plug_type": "CHAdeMO",
+            "max_rate_kw": "51"
+          },
+          {
+            "id": "3",
+            "type": "Rapid",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "OCCUPIED"
+          },
+          {
+            "connector_id": "2",
+            "status": "UNAVAILABLE"
+          },
+          {
+            "connector_id": "3",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "620903",
+        "site_name": "Marine Drive, Monifieth",
+        "street": "Monifieth",
+        "city": "Marine Drive",
+        "postcode": "DD5 4NN",
+        "lat": 56.48012,
+        "lon": -2.81326,
+        "distance_km": 14.77,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "620908",
+        "site_name": "Marine Drive, Monifieth",
+        "street": "Monifieth",
+        "city": "Marine Drive",
+        "postcode": "DD5 4NN",
+        "lat": 56.48012,
+        "lon": -2.81326,
+        "distance_km": 14.77,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "22"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      },
+      {
+        "id": "10883619",
+        "site_name": "East Basin Car Park, Anstruther",
+        "street": "Anstruther",
+        "city": "East Basin Car Park, Anstruther",
+        "postcode": "KY10 3AB",
+        "lat": 56.221611,
+        "lon": -2.697097,
+        "distance_km": 14.93,
+        "overall_status": "AVAILABLE",
+        "connectors": [
+          {
+            "id": "1",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          },
+          {
+            "id": "2",
+            "type": "AC",
+            "plug_type": "Type 2",
+            "max_rate_kw": "7"
+          }
+        ],
+        "connector_statuses": [
+          {
+            "connector_id": "1",
+            "status": "AVAILABLE"
+          },
+          {
+            "connector_id": "2",
+            "status": "AVAILABLE"
+          }
+        ]
+      }
+    ]
+  }
+}
